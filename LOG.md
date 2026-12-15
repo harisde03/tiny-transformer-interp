@@ -53,3 +53,8 @@ Misery honours that the king's not which now to be allegiance.
 
 My Take:
 I noticed that the model can generate the NAME: with colon and separator using dashes, just like how shakespeare play would. it also able to repeat name like LEONTES. Although there's new word like "aneighbour" and most of the generated lines don't mean anything. I think we can train the model from movie scripts or classic books. We managed to make the loss from 4.x down to 1.x which indicates how the model are actually learning from the characters and texts (pretty sure lower means better).
+
+Question for future learning:
+1. How do the model know when to stop in a single line?
+2. How do the model know to create new line after NAME:?
+3. Does GPU matter on training time and memory only or quality too?
